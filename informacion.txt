@@ -1,0 +1,7 @@
+Objetivo del Proyecto: Facilitar la realización de ecuaciones químicas y optimizar diversos procesos matemáticos.
+Público al que va dirigido: Estudiantes de química y bioquímica.
+Tres características principales:
+1. Balanceo de ecuaciones químicas mediante el uso de álgebra lineal
+2. Consulta de masas molar.
+3. Validación de reactivos.
+
